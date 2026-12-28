@@ -1,6 +1,37 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
-  <rect width="800" height="400" fill="white"/>
-  <text x="400.0" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#111">Monaco Sea State — 2026-12-28 (Open-Meteo Marine)</text>
-  <text x="400.0" y="50" text-anchor="middle" font-size="12" fill="#666">Wave height (m) over 24 hours | SST constant at 15.8 C</text>
+  <title>Monaco Wave Height — 2026-12-28 (Open-Meteo Marine)</title>
+  <rect width="800" height="400" fill="#0f172a"/>
+  <text x="400" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="sans-serif">Monaco Wave Height (m) — 2026-12-28</text>
+  <text x="400" y="50" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="sans-serif">Source: Open-Meteo Marine API | SST flat 15.8°C</text>
+  <!-- axes -->
+  <line x1="60" y1="80" x2="60" y2="340" stroke="#475569" stroke-width="1"/>
+  <line x1="60" y1="340" x2="760" y2="340" stroke="#475569" stroke-width="1"/>
+  <!-- y labels -->
+  <text x="50" y="85" text-anchor="end" fill="#94a3b8" font-size="10">0.6</text>
+  <text x="50" y="145" text-anchor="end" fill="#94a3b8" font-size="10">0.5</text>
+  <text x="50" y="205" text-anchor="end" fill="#94a3b8" font-size="10">0.4</text>
+  <text x="50" y="265" text-anchor="end" fill="#94a3b8" font-size="10">0.3</text>
+  <text x="50" y="345" text-anchor="end" fill="#94a3b8" font-size="10">0.2</text>
+  <!-- grid lines -->
+  <line x1="60" y1="80" x2="760" y2="80" stroke="#1e293b" stroke-width="0.5"/>
+  <line x1="60" y1="140" x2="760" y2="140" stroke="#1e293b" stroke-width="0.5"/>
+  <line x1="60" y1="200" x2="760" y2="200" stroke="#1e293b" stroke-width="0.5"/>
+  <line x1="60" y1="260" x2="760" y2="260" stroke="#1e293b" stroke-width="0.5"/>
+  <line x1="60" y1="320" x2="760" y2="320" stroke="#1e293b" stroke-width="0.5"/>
+  <!-- data: 24 points, x from 60 to 760 step ~29.2, y = 340 - (wave-0.2)*400 -->
+  <!-- 0.54,0.52,0.48,0.46,0.44,0.42,0.40,0.38,0.36,0.34,0.32,0.30,0.28,0.30,0.30,0.32,0.32,0.34,0.34,0.32,0.32,0.30,0.30,0.32 -->
+  <polyline points="60,124 89.2,132 118.3,148 147.5,156 176.7,164 205.8,172 235,180 264.2,188 293.3,196 322.5,204 351.7,212 380.8,220 410,228 439.2,220 468.3,220 497.5,212 526.7,212 555.8,204 585,204 614.2,212 643.3,212 672.5,220 701.7,220 730.8,212" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+  <!-- dots -->
+  <circle cx="60" cy="124" r="3" fill="#38bdf8"/>
+  <circle cx="410" cy="228" r="4" fill="#f87171"/>
+  <text x="420" y="220" fill="#f87171" font-size="10" font-family="sans-serif">min 0.28m @12:00</text>
+  <circle cx="60" cy="124" r="4" fill="#4ade80"/>
+  <text x="70" y="115" fill="#4ade80" font-size="10" font-family="sans-serif">max 0.54m @00:00</text>
+  <!-- x labels -->
+  <text x="60" y="360" text-anchor="middle" fill="#94a3b8" font-size="9">00:00</text>
+  <text x="205.8" y="360" text-anchor="middle" fill="#94a3b8" font-size="9">06:00</text>
+  <text x="351.7" y="360" text-anchor="middle" fill="#94a3b8" font-size="9">12:00</text>
+  <text x="497.5" y="360" text-anchor="middle" fill="#94a3b8" font-size="9">18:00</text>
+  <text x="730.8" y="360" text-anchor="middle" fill="#94a3b8" font-size="9">23:00</text>
+  <text x="400" y="385" text-anchor="middle" fill="#64748b" font-size="10" font-family="sans-serif">Hour (UTC) — 2026-12-28</text>
 </svg>
